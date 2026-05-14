@@ -36,6 +36,7 @@
   * [Books](#books)
   * [Courses](#courses)
 * [X Desktop Environments](#x-desktop-environments)
+- [NixOS](https://nixos.org/) - A Linux distribution built on top of the Nix package manager.
   * [GNOME](#gnome)
   * [KDE](#kde)
   * [Xfce](#xfce)
